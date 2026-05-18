@@ -11,7 +11,7 @@ import random
 from datetime import datetime, timezone, timedelta
 
 CST = timezone(timedelta(hours=8))
-DATA_DIR = os.path.expanduser("~/.openclaw/workspace/ai-reward-data")
+DATA_DIR = os.path.expanduser("~/.openclaw/workspace/utils/ai-reward-data")
 DATA_FILE = os.path.join(DATA_DIR, "reward-state.json")
 CONFIG_FILE = os.path.join(DATA_DIR, "reward-config.json")
 

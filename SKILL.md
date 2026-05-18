@@ -9,8 +9,8 @@ description: AI 奖励/惩罚系统 v2。支持自定义货币（工资/饼干/�
 
 ## 数据文件
 
-- 配置: `~/.openclaw/workspace/ai-reward-data/reward-config.json`
-- 状态: `~/.openclaw/workspace/ai-reward-data/reward-state.json`
+- 配置: `~/.openclaw/workspace/utils/ai-reward-data/reward-config.json`
+- 状态: `~/.openclaw/workspace/utils/ai-reward-data/reward-state.json`
 
 ## CLI 路径
 
